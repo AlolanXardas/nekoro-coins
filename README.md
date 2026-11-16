@@ -19,7 +19,7 @@ Needs JDK 21. The code and textures are shared in `source/common`; every loader 
 
 ```
 cd source
-.\build-all.ps1                  # all projects, jars go to ..\Gotowe\<version>
+.\build-all.ps1                  # all projects, jars go to ..\release\<version>
 .\build-all.ps1 fabric-1.21.1    # selected ones
 ```
 

@@ -31,10 +31,10 @@ public final class CoinConfig {
             //          "pattern" (up to 3 rows of up to 3 letters) with "key" (letter: item or #tag) for a shaped recipe,
             //          or "ingredients" (a list of items or #tags) for a shapeless one; "count": how many coins it makes.
             //          A recipe with an item of a mod that is not installed is left out.
-            //          The default recipes use the materials of Nekoro Gear, which have the same colours: the Copper Coin
-            //          from 4 copper nuggets around an iron nugget, every other colour from a Copper Coin with 4 pieces of
+            //          The default recipes use the materials of Nekoro Gear, which have the same colors: the Copper Coin
+            //          from 4 copper nuggets around an iron nugget, every other color from a Copper Coin with 4 pieces of
             //          its material, or with one emerald, diamond or netherite scrap. A symbol coin is the coin of its
-            //          colour with an ink sac, a cat coin the coin of its colour with string.
+            //          color with an ink sac, a cat coin the coin of its color with string.
             // Older files may have recipe_item, recipe_count and result_count instead: recipe_count of recipe_item make
             // result_count coins. Both kinds work.
             """;
